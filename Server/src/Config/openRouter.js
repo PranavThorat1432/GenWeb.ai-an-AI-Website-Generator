@@ -3,7 +3,7 @@ dotenv.config();
 
 const openRouterUrl = 'https://openrouter.ai/api/v1/chat/completions';
 const openRouterAPIKey = process.env.OPENROUTER_API_KEY;
-const model = 'deepseek/deepseek-chat';
+const model = 'nvidia/nemotron-3-ultra-550b-a55b:free';
 
 
 const retryWithBackoff = async (fn, retries = 3, delay = 1000) => {
